@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Age Calculator • CodeAlpha Task 1</title>
+  <meta name="description" content="A simple, responsive age calculator that computes age in years, months, and days from a given date of birth." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Floating numbers background -->
+  <div class="number-bg">
+    <span>0</span><span>1</span><span>2</span><span>3</span><span>4</span>
+    <span>5</span><span>6</span><span>7</span><span>8</span><span>9</span>
+    <span>0</span><span>1</span><span>2</span><span>3</span><span>4</span>
+    <span>5</span><span>6</span><span>7</span><span>8</span><span>9</span>
+  </div>
+
+  <div class="app" role="application" aria-label="Age Calculator">
+    <header>
+      <img src="logo.png" alt="CodeAlpha Logo" class="logo" />
+      <h1 class="header-title">Age Calculator</h1>
+      <span class="badge">CodeAlpha • Task 1</span>
+    </header>
+
+    <main>
+      <div class="grid">
+        <div class="field">
+          <label for="dob">Date of Birth</label>
+          <input id="dob" type="date" max="" aria-describedby="err" />
+          <div id="err" class="error" role="alert"></div>
+          <div class="actions">
+            <button id="calc">Calculate Age</button>
+            <button id="reset" class="btn-secondary">Reset</button>
+          </div>
+        </div>
+
+        <div id="result" class="result" aria-live="polite">
+          <h2>Your Age</h2>
+          <div class="kpi">
+            <div class="pill"><span class="num" id="years">—</span><span class="muted">Years</span></div>
+            <div class="pill"><span class="num" id="months">—</span><span class="muted">Months</span></div>
+            <div class="pill"><span class="num" id="days">—</span><span class="muted">Days</span></div>
+          </div>
+          <p class="muted" id="summary" style="margin-top:12px"></p>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      Built by Maryum Abrar • Web Development Intern @ CodeAlpha • Task 1 (Age Calculator)
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
